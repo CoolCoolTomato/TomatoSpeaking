@@ -16,6 +16,16 @@ Choose the package for your computer from [Tomato Speaking releases](https://git
 
 On macOS, open the disk image and drag Tomato Speaking to Applications. On Windows, open the installer and follow the prompts. The initial packages are preview builds. The macOS installers are signed with Developer ID and notarized by Apple. The Windows installer is unsigned. See the release notes for details.
 
+## App screenshots
+
+### Speaking practice
+
+![Speaking practice screen with the question, your answer and a model answer](images/practice.png)
+
+### Question bank
+
+![Question bank with search, filters and practice progress](images/library.png)
+
 ## Start practising
 
 1. Open the question library. You can import 430 bundled questions covering Parts 1, 2 and 3, add your own, or import JSON or CSV using the templates in the app.

@@ -16,6 +16,16 @@
 
 macOS 上打开磁盘映像，将 Tomato Speaking 拖入「应用程序」。Windows 上打开安装包，按提示安装。首批安装包是预览版。macOS 安装包已使用 Developer ID 签名并通过 Apple 公证。Windows 安装包未签名。详情见发布说明。
 
+## 应用截图
+
+### 口语练习
+
+![口语练习页，展示题目、自己的回答和参考答案](images/practice.png)
+
+### 题库
+
+![题库页，展示搜索、筛选和练习进度](images/library.png)
+
 ## 开始练习
 
 1. 打开题库。可以导入内置的 430 道题目，涵盖 Part 1、2、3，也可以手动添加，或用应用中的模板导入 JSON 或 CSV。
