@@ -6,15 +6,17 @@
 
 ## 下载安装
 
-在 [Tomato Speaking 发布页](https://github.com/CoolCoolTomato/TomatoSpeaking/releases)选择与你电脑匹配的安装包。
+在 [Tomato Speaking v0.1.1 发布页](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/tag/v0.1.1)选择与你电脑匹配的安装包。
 
 | 平台 | 安装包 |
 | --- | --- |
-| 搭载 Apple 芯片的 Mac | [TomatoSpeaking-0.1.0-macos-arm64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-macos-arm64.dmg) |
-| 搭载 Intel 芯片的 Mac | [TomatoSpeaking-0.1.0-macos-x64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-macos-x64.dmg) |
-| Windows x64 | [TomatoSpeaking-0.1.0-windows-x64-setup.exe](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-windows-x64-setup.exe) |
+| 搭载 Apple 芯片的 Mac | [TomatoSpeaking-0.1.1-macos-arm64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.1/TomatoSpeaking-0.1.1-macos-arm64.dmg) |
+| 搭载 Intel 芯片的 Mac | [TomatoSpeaking-0.1.1-macos-x64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.1/TomatoSpeaking-0.1.1-macos-x64.dmg) |
+| Windows x64 | [TomatoSpeaking-0.1.1-windows-x64-setup.exe](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.1/TomatoSpeaking-0.1.1-windows-x64-setup.exe) |
 
-macOS 上打开磁盘映像，将 Tomato Speaking 拖入「应用程序」。Windows 上打开安装包，按提示安装。首批安装包是预览版。macOS 安装包已使用 Developer ID 签名并通过 Apple 公证。Windows 安装包未签名。详情见发布说明。
+macOS 上打开磁盘映像，将 Tomato Speaking 拖入「应用程序」。两份 Mac 安装包均使用 Developer ID 签名，并附有 Apple 公证票据。Windows 上打开未签名的安装包，按提示安装。
+
+从 v0.1.0 升级后，请在设置中重新输入 API Key。原有题目、录音和练习记录会保留。
 
 ## 应用截图
 
@@ -51,6 +53,6 @@ python3 scripts/convert-question-bank.py "question-banks/ielts-speaking/题库.m
 
 ## 数据与隐私
 
-题库、练习记录、参考答案和音频保存在本机。API Key 保存在系统凭据库。使用 AI 功能时，应用会将本次任务所需的录音或文本发送给你配置的服务商。
+题库、练习记录、参考答案和音频保存在本机。从 v0.1.1 起，API Key 以明文存入本地 `practice.sqlite` 数据库，数据库的备份和副本也包含 Key。使用 AI 功能时，应用会将本次任务所需的录音或文本发送给你配置的服务商。
 
 目标分数用于调整参考答案的措辞。应用提供语法和表达建议，不评估发音，也不提供雅思成绩预测。

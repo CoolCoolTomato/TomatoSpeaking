@@ -6,15 +6,17 @@ Tomato Speaking is a desktop app for practising IELTS speaking in your own words
 
 ## Download and install
 
-Choose the package for your computer from [Tomato Speaking releases](https://github.com/CoolCoolTomato/TomatoSpeaking/releases).
+Choose the package for your computer from [Tomato Speaking v0.1.1](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/tag/v0.1.1).
 
 | Platform | Package |
 | --- | --- |
-| Mac with Apple silicon | [TomatoSpeaking-0.1.0-macos-arm64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-macos-arm64.dmg) |
-| Intel Mac | [TomatoSpeaking-0.1.0-macos-x64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-macos-x64.dmg) |
-| Windows x64 | [TomatoSpeaking-0.1.0-windows-x64-setup.exe](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.0/TomatoSpeaking-0.1.0-windows-x64-setup.exe) |
+| Mac with Apple silicon | [TomatoSpeaking-0.1.1-macos-arm64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.1/TomatoSpeaking-0.1.1-macos-arm64.dmg) |
+| Intel Mac | [TomatoSpeaking-0.1.1-macos-x64.dmg](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.1/TomatoSpeaking-0.1.1-macos-x64.dmg) |
+| Windows x64 | [TomatoSpeaking-0.1.1-windows-x64-setup.exe](https://github.com/CoolCoolTomato/TomatoSpeaking/releases/download/v0.1.1/TomatoSpeaking-0.1.1-windows-x64-setup.exe) |
 
-On macOS, open the disk image and drag Tomato Speaking to Applications. On Windows, open the installer and follow the prompts. The initial packages are preview builds. The macOS installers are signed with Developer ID and notarized by Apple. The Windows installer is unsigned. See the release notes for details.
+On macOS, open the disk image and drag Tomato Speaking to Applications. Both Mac installers are signed with Developer ID and include Apple's notarization ticket. On Windows, open the unsigned installer and follow the prompts.
+
+If you're upgrading from v0.1.0, enter your API key again in Settings. Your questions, recordings and practice history are kept.
 
 ## App screenshots
 
@@ -51,6 +53,6 @@ python3 scripts/convert-question-bank.py "question-banks/ielts-speaking/题库.m
 
 ## Your data
 
-Questions, attempts, model answers and audio are saved on your computer. API keys are stored in the system credential store. When you request AI processing, the app sends the audio or text needed for that task to the provider you configured.
+Questions, attempts, model answers and audio are saved on your computer. As of v0.1.1, API keys are stored in plain text in the local `practice.sqlite` database. Database backups and copies also contain the keys. When you request AI processing, the app sends the audio or text needed for that task to the provider you configured.
 
 The target band guides the wording of model answers. The app provides language feedback and does not score your IELTS performance or assess pronunciation.
