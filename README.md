@@ -33,6 +33,22 @@ On macOS, open the disk image and drag Tomato Speaking to Applications. On Windo
 3. Open a question, record an answer, then stop and listen. Choose **Analyze** to save the attempt and request a transcript and corrections, or **Cancel** to discard the draft.
 4. When a transcript is available, choose **Generate new answer** to create a new model answer. Listen to it for practice, and lock a version you want to keep using. If speech generation fails, you can retry the audio separately.
 
+## IELTS speaking question bank
+
+The bank contains 430 questions: 172 for Part 1, 48 cue cards for Part 2, and 210 questions for Part 3.
+
+- [Original Markdown](question-banks/ielts-speaking/%E9%A2%98%E5%BA%93.md) for browsing the questions.
+- [Download the importable JSON](https://raw.githubusercontent.com/CoolCoolTomato/TomatoSpeaking/main/question-banks/ielts-speaking/questions.json) for Tomato Speaking.
+- [Python conversion script](scripts/convert-question-bank.py) for regenerating the JSON.
+
+To import the downloaded JSON, put it in its own folder. In **Question library → Import folder**, select that folder. If your library is empty, you can also import the same questions directly from the app’s default question bank.
+
+To regenerate the JSON, run this from the repository root with Python 3:
+
+```sh
+python3 scripts/convert-question-bank.py "question-banks/ielts-speaking/题库.md" question-banks/ielts-speaking/questions.json
+```
+
 ## Your data
 
 Questions, attempts, model answers and audio are saved on your computer. API keys are stored in the system credential store. When you request AI processing, the app sends the audio or text needed for that task to the provider you configured.
